@@ -8,10 +8,12 @@ name: Pi image scripts
 
 on:
   push:
+    branches: [main]
     paths:
       - "pi-image/**"
       - ".github/workflows/pi-image-test.yml"
   pull_request:
+    branches: [main]
     paths:
       - "pi-image/**"
       - ".github/workflows/pi-image-test.yml"
